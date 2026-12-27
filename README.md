@@ -1,16 +1,23 @@
-## Hi there 👋
+# Aditya Gupta
 
-<!--
-**Adi-gpta/Adi-gpta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Undergraduate | University at Buffalo**
 
-Here are some ideas to get you started:
+BITS Pilani–University at Buffalo 2+2 pathway · Buffalo, New York
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a computer science student interested in building reliable software and exploring practical applications of machine learning.
+
+### Areas of interest
+
+- Software engineering and systems programming
+- Machine learning and artificial intelligence
+- Data-driven research and backend development
+
+### Currently
+
+- Studying computer science at the University at Buffalo
+- Building a portfolio of hands-on software and AI projects
+- Seeking Summer 2027 internship opportunities
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/adityagupt55/)
